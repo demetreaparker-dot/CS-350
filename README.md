@@ -26,5 +26,3 @@ The most transferable skills I developed include Python programming, debugging, 
 
 I made the project maintainable by organizing the Python code into functions, using descriptive variable names, including comments, and separating different system responsibilities. The state machine structure made the thermostat's behavior easier to understand and modify. Using configurable values for GPIO pins and temperature settings also made the program more adaptable to future changes.
 
-
-I used OpenAI's ChatGPT to assist with troubleshooting, code development, technical explanations, documentation, and organizing this portfolio reflection. I tested the thermostat hardware and software on my Raspberry Pi and reviewed the project materials.
